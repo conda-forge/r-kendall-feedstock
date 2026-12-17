@@ -3,7 +3,7 @@
 
 package:
   name: r-kendall
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7b1e676a5e4855ed7c69f343b1241833f97b03399cdc640c8b62633b7897b6e9
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
